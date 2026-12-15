@@ -1,54 +1,67 @@
-Hyppää sisältöön
+Tietosuojavaltuutetun toimisto
+Turvaamme oikeuksiasi henkilötietojen käsittelyssä
+Tervetuloa uudistuneelle Tietosuoja.fi-sivustolle!
+Kehitämme sivustoa edelleen, ja osa sisällöistä täydentyy vielä. Pahoittelemme mahdollisia puutteita.
+Lue lisää uudistuksesta
 Yksityishenkilöille
 Organisaatioille
-Tietosuojavaltuutetun toimisto turvaa oikeuksiasi ja vapauksiasi henkilötietojen käsittelyssä
-Oikopolkuja
-Usein kysyttyä
-Tee ilmoitus tietosuojavaltuutetulle
+Asioi tai tee ilmoitus
+Ohjeita ja usein kysyttyä
 Tietoturvaloukkaukset
 Neuvoja tietovuodon uhreille
+Tietosuojaoikeudet
+Terveydenhuolto
+Työelämä
+Uutiset
+Puhelinneuvontamme on suljettu 18.12.2026‒11.1.2027
+11.12.2026
+Unionin tuomioistuin vahvisti, että Euroopan tietosuojaneuvoston Metaa koskeva päätös ja menettely olivat lainmukaisia
+10.12.2026
+Tietosuojavaltuutetun toimiston verkkosivut uudistuivat
+09.12.2026
+Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa
+25.11.2026
+Lisää uutisia
+Tekoälyjärjestelmät ja tietosuoja
+Miten tietosuojalainsäädäntö on huomioitava tekoälyjärjestelmien käytössä ja kehittämisessä?
+Tekoälyn käytön valvonta
+Olemme yksi EU:n tekoälyasetusta valvovista markkinavalvontaviranomaisista Suomessa.
+Lue lisää tekoälyasetuksesta
+Henkilötietojen käsittelyn säännöt
+EU:n yleinen tietosuoja-asetus ja muu tietosuojalainsäädäntö suojaavat henkilötietoja.
+Tutustu lainsäädäntöön
+Etsitkö näitä?
 Tunne oikeutesi
+Tietosuojaperiaatteet
+Mitä on tietosuoja?
+Mikä on henkilötieto?
 Tietosuojavastaavat
-Ajankohtaista
-RSS
-(avautuu uuteen ikkunaan)
-(avautuu uuteen ikkunaan)
-Mindemo Oy:lle seuraamusmaksu verkkosivuevästeiden tietosuojapuutteista
-Tietosuojavaltuutetun toimiston seuraamuskollegio on määrännyt terveyspalveluja tarjoavalle Mindemo Oy:lle 33 000 euron hallinnollisen seuraamusmaksun. Yritys toimi aiemmin nimellä Heltti Oy. Yritys oli ottanut verkkoajanvarauspalvelussaan käyttöön evästeitä ja muita seurantatyökaluja ilman riittävää arviointia ja suojatoimenpiteitä.
-Näytä lisää
-Tiedote
-8.10.2026 10.04
-Euroopan tietosuojaneuvosto yhdenmukaistaa seuraamusmaksujen määräämisen arviointia EU:ssa
-Tietosuojaneuvosto on antanut syyskuun täysistunnossaan ohjeen, jolla selkeytetään hallinnollisten seuraamusmaksujen määräämistä tietosuojalainsäädännön rikkomisesta. Sidosryhmät voivat antaa palautetta ohjeluonnoksesta 13. marraskuuta saakka. Lisäksi täysistunnossa hyväksyttiin lopullinen ohje digipalveluasetuksen ja tietosuoja-asetuksen välisestä suhteesta.
-Näytä lisää
-Tiedote
-23.9.2026 15.17
-Tietosuojavaltuutettu antoi uuden päätöksen koulujen sähköistä opetusalustaa koskevassa asiassa
-Tietosuojavaltuutettu on arvioinut uudelleen henkilötietojen käsittelyä sähköisellä opetusalustalla Espoon kaupungin perusopetuksessa korkeimman hallinto-oikeuden päätöksen jälkeen. Uudessa päätöksessä täsmennetään, että tietoja voidaan käsitellä sähköisessä opetusohjelmassa perusopetuksen järjestämiseksi, mutta oppilaiden henkilötiedot eivät saa päätyä palveluntarjoajan tai muiden tahojen käyttötarkoituksiin. Tietosuojavaltuutettu korostaa vastuullisuuden merkitystä, kun kunnissa ja kouluissa valitaan digitaalisia ratkaisuja.
-Näytä lisää
-Tiedote
-22.9.2026 10.28
-Kaikki tiedotteet
-Tietosuojavaltuutetun toimiston blogi
-28.1.2026
-Globaali datatalous myllerryksessä – mikä on Euroopan suunta?
-Kansainvälinen tietosuojapäivä on vakiintunut hyväksi hetkeksi tarkastella tietosuojan ajankohtaisia kysymyksiä ja suunnata katse tulevaan. Tänään polttavimpia teemoja leimaa murros: EU:ssa digi- ja datasääntelyyn ehdotetaan muutoksia ja datatalous on globaalisti uuden vaiheen edessä. Muuttuva sääntely, teknologinen kehitys ja innovointi kytkeytyvät entistä tiiviimmin geopoliittisiin kysymyksiin ja Euroopan kilpailukyvyn tulevaisuuteen.
-Näytä lisää
-Piilotettu
-Sivun alkuun
+Henkilötietojen käsittelyperusteet
+Henkilötietojen siirrot
+Tietosuojavaltuutetun toimisto työpaikkana
 
 LÄHTEEN VIRALLISET LINKIT
-https://tietosuoja.fi/-/euroopan-tietosuojaneuvosto-yhdenmukaistaa-seuraamusmaksujen-maaraamisen-arviointia-eu-ssa
-https://tietosuoja.fi/-/globaali-datatalous-myllerryksessa-mika-on-euroopan-suunta-
-https://tietosuoja.fi/-/mindemo-oy-lle-seuraamusmaksu-verkkosivuevasteiden-tietosuojapuutteista
-https://tietosuoja.fi/-/tietosuojavaltuutettu-antoi-uuden-paatoksen-koulujen-sahkoista-opetusalustaa-koskevassa-asiassa
-https://tietosuoja.fi/ajankohtaista
-https://tietosuoja.fi/etusivu/-/asset_publisher/GcYqYm2ssJIz/rss
-https://tietosuoja.fi/jos-joudut-tietoturvaloukkauksen-kohteeksi
-https://tietosuoja.fi/lomakkeet
-https://tietosuoja.fi/organisaatiot
-https://tietosuoja.fi/tietosuojavastaavat
-https://tietosuoja.fi/tietoturvaloukkaukset
-https://tietosuoja.fi/tunne-oikeutesi
-https://tietosuoja.fi/usein-kysyttya
-https://tietosuoja.fi/yksityishenkilot
+https://www.tietosuoja.fi/ajankohtaista/tiedote-ja-uutisarkisto/
+https://www.tietosuoja.fi/ajankohtaista/tiedote-ja-uutisarkisto/puhelinneuvontamme-on-suljettu-18-12-2026%e2%80%9211-1-2027/
+https://www.tietosuoja.fi/ajankohtaista/tiedote-ja-uutisarkisto/tietosuojan-maailmankokous-tietosuojaviranomaisilta-suosituksia-tekoalyagenteista-ja-tekoalyn-kaytosta-opetuksessa/
+https://www.tietosuoja.fi/ajankohtaista/tiedote-ja-uutisarkisto/tietosuojavaltuutetun-toimiston-verkkosivut-uudistuivat-2/
+https://www.tietosuoja.fi/ajankohtaista/tiedote-ja-uutisarkisto/unionin-tuomioistuin-vahvisti-etta-euroopan-tietosuojaneuvoston-metaa-koskeva-paatos-ja-menettely-olivat-lainmukaisia/
+https://www.tietosuoja.fi/organisaatiot/
+https://www.tietosuoja.fi/organisaatiot/henkilotietojen-kasittelyperusteet/
+https://www.tietosuoja.fi/organisaatiot/henkilotietojen-siirrot-euroopan-talousalueen-ulkopuolelle/
+https://www.tietosuoja.fi/organisaatiot/tietosuojaperiaatteet/
+https://www.tietosuoja.fi/organisaatiot/tietosuojavastaavat/
+https://www.tietosuoja.fi/organisaatiot/tietoturvaloukkaukset/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/lainsaadantoa/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/mika-on-henkilotieto/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/mita-on-tietosuoja/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/ohjeita-ja-usein-kysyttya/tyoelama/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/tekoalyjarjestelmat-ja-tietosuoja/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/tekoalyn-kayton-valvonta/
+https://www.tietosuoja.fi/tietoa-ja-ohjeita/terveydenhuolto/
+https://www.tietosuoja.fi/tietoa-meista/asiointi/
+https://www.tietosuoja.fi/tietoa-meista/tietosuojavaltuutetun-toimisto-tyopaikkana/
+https://www.tietosuoja.fi/yksityishenkilot/
+https://www.tietosuoja.fi/yksityishenkilot/jos-joudut-tietoturvaloukkauksen-kohteeksi/
+https://www.tietosuoja.fi/yksityishenkilot/tunne-oikeutesi/
