@@ -6,8 +6,9 @@ MCP:n säädösdata, luokittelusäännöt ja oikeudelliset tarkistuspäivät sä
 
 | Lähde | Havainto | Aiempi SHA-256 | Uusi SHA-256 |
 |---|---|---|---|
-| [Cellar: säädösmuutokset, oikaisut, konsolidoinnit ja oikeusperustat](https://publications.europa.eu/webapi/rdf/sparql) | muuttunut | ce0c8263e493387d477552fe87053c8c7b630b474e9dbe142c98557523db843d | e7ede568624ba3b2b02031682cbd3d73e56b5bd1fae09bc55d37c135fac50843 |
-| [Komission tekoälyasetussivu ja ohjeiden linkit](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) | muuttunut | 1c6dad487d5939a7fc54314609656ff2a87c61c50de4093874da186c755abf4a | f6bc1ac81fcd36b8086bd154b9057eca5cbe73429d7f1ee1725ca339f15432ac |
+| [Cellar: säädösmuutokset, oikaisut, konsolidoinnit ja oikeusperustat](https://publications.europa.eu/webapi/rdf/sparql) | muuttunut | e7ede568624ba3b2b02031682cbd3d73e56b5bd1fae09bc55d37c135fac50843 | 38fe7cb25ccebb08207b7e8709d4b55c4119524f78a481dcdb4be531614d370f |
+| [Komission tekoälyasetussivu ja ohjeiden linkit](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) | muuttunut | f6bc1ac81fcd36b8086bd154b9057eca5cbe73429d7f1ee1725ca339f15432ac | fd613ea24ee0d9cf55897fb4d9d819fc88f44f4de979c5c1199c9758a0dba594 |
+| [Tietosuojavaltuutetun toimiston julkaisut ja linkit](https://tietosuoja.fi) | muuttunut | 420e59358e6a49de5ca5cb8570b513c6d27b8594b276361bcece9a35547fefb9 | ff37f016ee6d48dbabd31b5b28dd6f015b27a9dc5dd503b4986ab8f75085326f |
 
 ## Tarkistettava
 
