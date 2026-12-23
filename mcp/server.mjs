@@ -10,7 +10,7 @@ import { aikajana, tarkistaPvm, VirheellinenSyote, virstanpylvas } from './lib/a
 import { ehdota } from './lib/haku.mjs';
 import { enimmaismaara, KOKOLUOKAT } from './lib/seuraamus.mjs';
 import { haeArtikla, haeValvonta } from './lib/haut.mjs';
-import { liiteIII, kiellot, DATA_TIEDOSTOT, lueRaaka, VASTUUVAPAUS } from './lib/data.mjs';
+import { liiteIII, kiellot, velvoitteet, DATA_TIEDOSTOT, lueRaaka, VASTUUVAPAUS } from './lib/data.mjs';
 import { tarkistaSkeema } from './lib/skeema.mjs';
 
 const PKG = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'package.json'), 'utf8'));
@@ -99,7 +99,9 @@ export const TYOKALUT = [
     suorita: ({ rooli, riskiluokka, paivamaara }) => {
       const paiva = tarkistaPvm(paivamaara);
       if (![...ROOLIT, 'gpai_tarjoaja'].includes(rooli)) throw new VirheellinenSyote('rooli: tuntematon');
-      const kaikkiAvoimuus = ['a_vuorovaikutus', 'a_merkinta', 'a_tunteet', 'a_syvavaarennos', 'a_teksti'].map((id) => ({ id, sovelletaan: virstanpylvas('yleinen_soveltaminen').pvm }));
+      // 50 art. 1–4 kohdan velvoitteet rooleineen aineistosta; 50 art. 5 kohta (a_tapa, ei ehtoa) seuraa niistä.
+      const kaikkiAvoimuus = velvoitteet.velvoitteet.filter((x) => x.taso === 'avoimuus' && x.ehto)
+        .map((x) => ({ id: x.id, koskee: x.roolit, sovelletaan: virstanpylvas('yleinen_soveltaminen').pvm }));
       const parametrit = {
         suuririskinen_liite_iii: { suuririskinen: true, perusteet: [{ peruste: 'liite_iii', sovelletaan: virstanpylvas('liite_iii').pvm }], liite3: ['4a'] },
         suuririskinen_liite_i: { suuririskinen: true, perusteet: [{ peruste: 'liite_i', sovelletaan: virstanpylvas('liite_i').pvm }] },
