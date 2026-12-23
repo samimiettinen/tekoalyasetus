@@ -54,6 +54,8 @@ Työkalu käsittelee asetuksen piiriin kuuluvan tekoälyjärjestelmän riskejä.
 
 ## Asennus
 
+Asenna [Node.js:n uusin pitkäaikaistuettu versio (LTS)](https://nodejs.org/en/download) ja tarkista se komennolla `node --version`. Jos käytät nvm:ää, `nvm install` repon juuressa lukee tiedoston [`.nvmrc`](.nvmrc) ja ottaa uusimman LTS-version käyttöön. Plugarin tekninen vähimmäisvaatimus on Node 18. Käytä päivittäisessä työssä [tuettua versiota](https://nodejs.org/en/about/previous-releases).
+
 ### Claude Code
 
 ```
@@ -179,7 +181,9 @@ npm run tarkista-lahteet # sisällön ja muutosviitteiden vertailu, ei kirjoituk
 node scripts/tarkista-lahteet.mjs --paivita --raportti=/polku/raporttiin # päivitä vain seurannan vertailuaineisto
 ```
 
-CI ajaa testit Node 18:lla, 20:lla ja 22:lla. Lähdeseuranta toimii omassa viikoittaisessa työnkulussaan. Lähdetarkistuksen paluukoodit: 0 = tarkistus onnistui (päivitystilassa vertailu kirjoitettu), 1 = tarkistus jäi puutteelliseksi, 2 = lukuajo löysi muutoksia. Testit toimivat ilman verkkoa.
+CI ajaa testit uusimmalla Node.js:n LTS-versiolla sekä yhteensopivuuden varmistamiseksi versioilla 18, 20, 22 ja 24. Testit toimivat ilman verkkoa. Viikoittainen lähdeseuranta hakee uusimman LTS-version jokaisella ajokerralla. [Dependabot](.github/dependabot.yml) tarkistaa GitHub Actionsin työkalut viikoittain ja ehdottaa päivityksiä pull requestissa.
+
+Lähdetarkistuksen paluukoodi 0 tarkoittaa onnistunutta tarkistusta ja päivitystilassa myös vertailuaineiston tallennusta. Koodi 1 kertoo puutteellisesta tarkistuksesta ja koodi 2 lukuajossa havaituista muutoksista.
 
 Muutosehdotukset ovat tervetulleita. Säädösviittauksen muutoksiin liitetään aina virallinen lähde.
 
