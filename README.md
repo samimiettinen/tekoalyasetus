@@ -63,6 +63,15 @@ Asenna [Node.js:n uusin pitkäaikaistuettu versio (LTS)](https://nodejs.org/en/d
 /plugin install tekoalyasetus@tekoalyasetus
 ```
 
+Tarkista yhteys päätteen komennolla `claude mcp get plugin:tekoalyasetus:tekoalyasetus` omassa työkansiossasi. Tila `Connected` kertoo, että palvelin vastasi Claude Codelle. Jos saat virheen `CONNECTION_CLOSED` ja lokissa lukee `Cannot find module` sekä työkansiosi polku, päivitä plugari vähintään versioon 1.3.2 seuraavilla komennoilla ja avaa uusi istunto.
+
+```sh
+claude plugin marketplace update tekoalyasetus
+claude plugin update tekoalyasetus@tekoalyasetus
+```
+
+Paikallista kehitystä varten käynnistä repon juuressa `claude --plugin-dir .`. Claude Code korvaa palvelimen polussa [muuttujan `${CLAUDE_PLUGIN_ROOT}`](https://code.claude.com/docs/en/plugins/manifest-reference) plugarin asennuskansiolla.
+
 ### Claude-työpöytäsovellus
 
 Valitse **Customize → Add plugin → Add marketplace** ja liitä `samimiettinen/tekoalyasetus`.
@@ -78,7 +87,7 @@ codex plugin add tekoalyasetus@tekoalyasetus
 
 Vaihtoehtoisesti asenna plugari `/plugins`-näkymästä. Aloita uusi istunto. Työpöytäsovelluksessa valitse plugari markkinapaikan lähteestä Plugins-näkymässä. Paikallisen kloonin voi lisätä komennolla `codex plugin marketplace add /absoluuttinen/polku/tekoalyasetus`.
 
-Codex käyttää juuren `plugin.json`- ja `mcp.json`-tiedostoja (portable-muoto), `.codex-plugin/plugin.json`-esitystietoja ja `.agents/plugins/marketplace.json`-katalogia. Ne generoidaan Claude-metatiedoista; palvelin ja sisältö ovat yhteisiä. Portable-MCP käyttää dokumentoitua `${PLUGIN_ROOT}`-muuttujaa. Clauden `.mcp.json` käyttää muotoa `${CLAUDE_PLUGIN_ROOT}`, jonka Claude Code korvaa plugarin asennuskansiolla. Älä käytä oletusarvomuotoa `${CLAUDE_PLUGIN_ROOT:-.}`: se laajenee käyttäjän työhakemistoon, ja palvelin jää käynnistymättä. Kehitä repoa paikallisesti komennolla `claude --plugin-dir .`. Paikallinen asennus ja seitsemän työkalun sekä resurssien löytyminen on tarkistettu Codex CLI 0.160.0:ssa. Käytä portable-muotoa tukevaa Codex-versiota.
+Codex käyttää juuren `plugin.json`- ja `mcp.json`-tiedostoja (portable-muoto), `.codex-plugin/plugin.json`-esitystietoja ja `.agents/plugins/marketplace.json`-katalogia. Ne generoidaan Claude-metatiedoista. Palvelin ja sisältö ovat yhteisiä. Portable-MCP käyttää [muuttujaa `${PLUGIN_ROOT}`](https://agent-plugins.org/plugin-authors/mcp-servers). Paikallinen asennus ja seitsemän työkalun sekä resurssien löytyminen on tarkistettu Codex CLI 0.160.0:ssa. Käytä portable-muotoa tukevaa Codex-versiota.
 
 Pelkkä MCP-palvelin: lisää `~/.codex/config.toml`-tiedostoon ja vaihda polku oman kloonisi **absoluuttiseksi poluksi**:
 
