@@ -7,8 +7,9 @@ import { fileURLToPath } from 'node:url';
 const JUURI = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const json = (juuri, polku) => JSON.parse(readFileSync(join(juuri, polku), 'utf8'));
 const muotoile = (o) => JSON.stringify(o, null, 2) + '\n';
-// Plugarina CLAUDE_PLUGIN_ROOT on asetettu; projektikansiossa (.mcp.json projektiasetuksena) polku on suhteellinen repon juureen.
-export const CLAUDE_MCP_ARG = '${CLAUDE_PLUGIN_ROOT:-.}/mcp/server.mjs';
+// Claude Code korvaa plugarin .mcp.json:ssa vain muodon ${CLAUDE_PLUGIN_ROOT}. Oletusarvomuoto ${CLAUDE_PLUGIN_ROOT:-.}
+// laajenee ympäristömuuttujana, jota ei ole asetettu, jolloin polku osoittaa käyttäjän työhakemistoon ja palvelin ei käynnisty.
+export const CLAUDE_MCP_ARG = '${CLAUDE_PLUGIN_ROOT}/mcp/server.mjs';
 
 export function codexTiedostot(juuri = JUURI) {
   const plugin = json(juuri, '.claude-plugin/plugin.json');
@@ -43,7 +44,7 @@ export function codexTiedostot(juuri = JUURI) {
   const portableMcp = {
     $schema: 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json',
     mcpServers: { [plugin.name]: { type: 'stdio', command: server.command,
-      args: server.args.map((a) => a.replace('${CLAUDE_PLUGIN_ROOT:-.}', '${PLUGIN_ROOT}')) } }
+      args: server.args.map((a) => a.replace('${CLAUDE_PLUGIN_ROOT}', '${PLUGIN_ROOT}')) } }
   };
   return {
     '.codex-plugin/plugin.json': muotoile(manifesti), '.agents/plugins/marketplace.json': muotoile(katalogi),
