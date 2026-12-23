@@ -22,7 +22,7 @@ AI systems that generate non-consensual sexually explicit and intimate content o
 Prohibitions 1-8 became effective in February 2025. The Commission published 2 key documents to support the practical application of the prohibited practices:
 The guidelines on prohibited AI practices under the AI Act , which offer legal explanations and practical examples to help stakeholders understand and comply with the prohibitions.
 The guidelines on the AI system definition of the AI Act , to assist stakeholders in determining the scope of the AI Act
-Prohibition 9 comes into effect in December 2026 and was introduced as a part of the AI Omnibus.
+Prohibition 9 was introduced as a part of the AI Omnibus and it is applicable from 02 December 2026.
 High risk
 AI use cases that can pose serious risks to health, safety or fundamental rights are classified as high-risk. These high-risk use-cases include:
 AI safety components in critical infrastructures (e.g. transport), the failure of which could put the life and health of citizens at risk
@@ -98,41 +98,48 @@ Study supporting the impact assessment
 Overview of the guidelines on the AI Act
 Standardisation of the AI Act
 Quick facts: Transparency rules for AI systems
+Follow us
+DigitalEU on Mastodon
+DigitalEU on LinkedIn
+DigitalEU on Facebook
+DigitalEU on YouTube
+DigitalEU on Instagram
+DigitalEU on X
 Latest News
-PRESS RELEASE
-| 16 November 2026
+Press release
+11 December 2026
+Commission launches challenge on AI-powered cybersecurity
+Digibyte
+04 December 2026
+Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU
+Press release
+02 December 2026
+EU ban on AI ‘nudification' apps starts to apply
+Press release
+23 November 2026
+Commission welcomes European Citizens' Panel recommendations on Democratic Resilience
+Press release
+16 November 2026
 Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake
-PRESS RELEASE
-| 05 November 2026
+Press release
+05 November 2026
 Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages
-DIGIBYTE
-| 30 October 2026
-First Virtual Worlds Partnership Annual Forum to take place in Valencia
-DIGIBYTE
-| 14 October 2026
-Digital Talent EU Days 2026: Building the skills for Europe's digital future
-DIGIBYTE
-| 13 October 2026
-EU and Ukraine deepen cooperation on cyber security at 5th Cyber Dialogue
-PRESS RELEASE
-| 05 October 2026
-Commission holds special meeting of Scientific panel on frontier AI safety and risks
 Browse Artificial intelligence
 Policy and legislation
+17-12-2026
+EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement
 19-10-2026
 First harmonised standard supporting the AI Act published in the Official Journal
 20-07-2026
 Guidelines on transparency obligations for providers and deployers of AI systems
-09-07-2026
-Commission opinion on the assessment of the Code of Practice on Transparency of AI-generated Content
 More
 Report / Study
+09-12-2026
+A report evaluates manipulation risks by AI models
+04-12-2026
+European cities set out ambitions for autonomous mobility under ADACities
 04-11-2026
 Executive Vice-President Virkkunen updates Council and Parliament on simplification, implementation and enforcement of the digital rulebook
-29-09-2026
-Study on the EU's strategic digital technologies for the next EU research & innovation programme
-15-07-2026
-AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security
 More
 Factsheet / infographic
 07-07-2026
@@ -155,30 +162,30 @@ Big Picture
 European approach to artificial intelligence
 The EU’s approach to artificial intelligence promotes excellence and trust, by boosting research and industrial capacity while ensuring safety and fundamental rights.
 The enforcement framework of the AI Act
-The enforcement of the AI Act is shared between the European Commission’s AI Office, the European...
+The enforcement of the AI Act is shared between the AI Office, the European Data Protection...
 AI talent, skills and literacy
 The Commission aims to increase the number of AI experts by training and attracting more researchers...
 Standardisation of the AI Act
 Harmonised standards will offer legal certainty under the AI Act, support innovation, and position...
 AI Act Whistleblower Tool
-The AI Act Whistleblower Tool empowers individuals to securely submit a report and contribute...
+The AI Act Whistleblower Tool empowers insiders working with AI systems to securely submit a report...
 AI Act Complaints tool
 The AI Act Complaints Tool allows individuals and organisations to submit complaints to the AI...
 Last update
-19 October 2026
+27 November 2026
 Print as PDF
 
 LÄHTEEN VIRALLISET LINKIT
 https://digital-strategy.ec.europa.eu/en/factpages/ai-continent-action-plan
 https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems
 https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
-https://digital-strategy.ec.europa.eu/en/library/ai-office-publishes-frontier-ai-expert-findings-eu-competitiveness-sovereignty-and-security
 https://digital-strategy.ec.europa.eu/en/library/commission-internal-use-artificial-intelligence
-https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content
 https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application
 https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act
 https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal
 https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence
+https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement
+https://digital-strategy.ec.europa.eu/en/library/european-cities-set-out-ambitions-autonomous-mobility-under-adacities
 https://digital-strategy.ec.europa.eu/en/library/executive-vice-president-virkkunen-updates-council-and-parliament-simplification-0
 https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models
 https://digital-strategy.ec.europa.eu/en/library/factsheet-action-plan-cybersecurity-and-artificial-intelligence
@@ -189,17 +196,17 @@ https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligat
 https://digital-strategy.ec.europa.eu/en/library/horizon-europe-new-projects-ai-data-and-robotics-2024-edition
 https://digital-strategy.ec.europa.eu/en/library/impact-assessment-regulation-artificial-intelligence
 https://digital-strategy.ec.europa.eu/en/library/living-repository-foster-learning-and-exchange-ai-literacy
+https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models
 https://digital-strategy.ec.europa.eu/en/library/rise-intelligent-edge-insights-metaos
-https://digital-strategy.ec.europa.eu/en/library/study-eus-strategic-digital-technologies-next-eu-research-innovation-programme
 https://digital-strategy.ec.europa.eu/en/library/study-supporting-impact-assessment-ai-regulation
 https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force
-https://digital-strategy.ec.europa.eu/en/news/commission-holds-special-meeting-scientific-panel-frontier-ai-safety-and-risks
 https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake
+https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity
 https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change
-https://digital-strategy.ec.europa.eu/en/news/digital-talent-eu-days-2026-building-skills-europes-digital-future
+https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-european-citizens-panel-recommendations-democratic-resilience
+https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu
 https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens
-https://digital-strategy.ec.europa.eu/en/news/eu-and-ukraine-deepen-cooperation-cyber-security-5th-cyber-dialogue
-https://digital-strategy.ec.europa.eu/en/news/first-virtual-worlds-partnership-annual-forum-take-place-valencia
+https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
 https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines
 https://digital-strategy.ec.europa.eu/en/node/9745/printable/pdf
 https://digital-strategy.ec.europa.eu/en/policies/ai-act-complaints-tool

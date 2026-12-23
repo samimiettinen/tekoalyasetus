@@ -16,20 +16,20 @@
 <FRBRauthoritative value="false"/>
 </FRBRWork>
 <FRBRExpression>
-<FRBRthis value="/akn/fi/act/statute-consolidated/2025/1377/fin@/!main"/>
-<FRBRuri value="/akn/fi/act/statute-consolidated/2025/1377/fin@"/>
+<FRBRthis value="/akn/fi/act/statute-consolidated/2025/1377/fin@20261281/!main"/>
+<FRBRuri value="/akn/fi/act/statute-consolidated/2025/1377/fin@20261281"/>
 <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1377/ajantasa/2025-12-22/fin"/>
 <FRBRdate date="2025-12-22" name="dateIssued"/>
-<FRBRdate date="2025-12-22" name="dateConsolidated"/>
+<FRBRdate date="2026-12-11" name="dateConsolidated"/>
 <FRBRauthor as="#role_author" href="#organization_fi.finlex"/>
 <FRBRversionNumber value="20251377"/>
 <FRBRlanguage language="fin"/>
 </FRBRExpression>
 <FRBRManifestation>
-<FRBRthis value="/akn/fi/act/statute-consolidated/2025/1377/fin@/!main.xml"/>
-<FRBRuri value="/akn/fi/act/statute-consolidated/2025/1377/fin@.akn"/>
+<FRBRthis value="/akn/fi/act/statute-consolidated/2025/1377/fin@20261281/!main.xml"/>
+<FRBRuri value="/akn/fi/act/statute-consolidated/2025/1377/fin@20261281.akn"/>
 <FRBRalias name="eli" value="http://data.finlex.fi/eli/sd/2025/1377/ajantasa/2025-12-22/fin/xml"/>
-<FRBRdate date="2026-10-18" name="dateProduced"/>
+<FRBRdate date="2026-12-23" name="dateProduced"/>
 <FRBRdate date="2025-12-29" name="datePublished"/>
 <FRBRauthor as="#role_editor" href="#organization_fi.finlex"/>
 <FRBRformat value="xml"/>
@@ -50,6 +50,16 @@
 <finlex:inForce>
 <finlex:dateEntryIntoForce date="2026-01-01"/>
 </finlex:inForce>
+<finlex:amendedBy>
+<finlex:statuteReference>
+<finlex:ref href="/akn/fi/act/statute/2026/1281">1281/2026</finlex:ref>
+<finlex:inForce>
+<finlex:dateEntryIntoForce date="2027-01-20">20.1.2027</finlex:dateEntryIntoForce>
+<finlex:noteEditorial/>
+</finlex:inForce>
+<finlex:noteEditorial>muutt. 3 §:ää</finlex:noteEditorial>
+</finlex:statuteReference>
+</finlex:amendedBy>
 </proprietary>
 </meta>
 <preface>
@@ -125,35 +135,68 @@
 <heading eId="chp_2__sec_3__heading">Suuririskisten tekoälyjärjestelmien markkinavalvontaviranomaiset </heading>
 <subsection eId="chp_2__sec_3__subsec_1">
 <intro eId="chp_2__sec_3__subsec_1__intro">
-<p>Tekoälyasetuksen 6 artiklan 1 kohdassa tarkoitettuja suuririskisiä tekoälyjärjestelmiä valvova markkinavalvontaviranomainen on:</p>
+<p>Tekoälyasetuksen 6 artiklan 1 kohdassa tarkoitettuja suuririskisiä tekoälyjärjestelmiä valvova
+markkinavalvontaviranomainen on:</p>
 </intro>
 <paragraph eId="chp_2__sec_3__subsec_1__para_1">
 <num>1)</num>
 <content>
-<p>Turvallisuus- ja kemikaalivirasto tekoälyasetuksen liitteen I jakson A kohdissa 4, 5, 7 ja 10 mainittujen säädösten osalta, kohdissa 1 ja 9 mainittujen säädösten osalta, jos kyse on kuluttajien käyttöön tarkoitetuista tuotteista, sekä tekoälyasetuksen liitteen I jakson A kohdassa 2 mainitun säädöksen osalta lukuun ottamatta tämän momentin 2 kohdassa Tullin valvonnan alaan säädettyä; </p>
+<p>Turvallisuus- ja kemikaalivirasto tekoälyasetuksen liitteen I jakson A kohdissa 4, 5, 7 ja 10
+mainittujen säädösten osalta, kohdissa 1 ja 9 mainittujen säädösten osalta, jos kyse on kuluttajien
+käyttöön tarkoitetuista tuotteista, sekä tekoälyasetuksen liitteen I jakson A kohdassa 2 mainitun
+säädöksen osalta lukuun ottamatta tämän momentin 2 kohdassa Tullin valvonnan alaan säädettyä; </p>
 </content>
 </paragraph>
 <paragraph eId="chp_2__sec_3__subsec_1__para_2">
 <num>2)</num>
 <content>
 <p>
- Tulli tekoälyasetuksen liitteen I jakson A kohdassa 2 mainitun säädöksen osalta markkinavalvontalain 4 §:n 2 momentin ja lelujen turvallisuudesta annetun lain
+ Tulli tekoälyasetuksen liitteen I jakson A kohdassa 2 mainitun säädöksen osalta
+markkinavalvontalain 4 §:n 2 momentin ja lelujen turvallisuudesta annetun lain
  <ref href="/akn/fi/act/statute-consolidated/2011/1154#sec_56">(1154/2011) 56 §:n</ref>
- 2 momentin mukaisesti;
+ 2 momentin
+mukaisesti;
  </p>
 </content>
 </paragraph>
 <paragraph eId="chp_2__sec_3__subsec_1__para_3">
 <num>3)</num>
 <content>
-<p>Liikenne- ja viestintävirasto tekoälyasetuksen liitteen I jakson A kohdissa 3 ja 6 mainittujen säädösten osalta;</p>
+<p>Liikenne- ja viestintävirasto tekoälyasetuksen liitteen I jakson A kohdissa 3 ja 6 mainittujen
+säädösten osalta;</p>
 </content>
 </paragraph>
+<paragraph eId="chp_2__sec_3__subsec_1__para_4v20261281" finlex:originalVersion="@20261281" finlex:originalVersionLabel="11.12.2026/1281">
+<num>4)</num>
+<content>
+<p>
+ Lupa- ja valvontavirasto työsuojeluviranomaisena tekoälyasetuksen liitteen I jakson A kohdassa 8
+mainitun säädöksen osalta sekä kohdissa 1 ja 9 mainittujen säädösten osalta, jos kyse on työsuojelun
+valvonnan alaan kuuluvista tuotteista työssä käytettäväksi tarkoitettujen teknisten laitteiden
+vaatimustenmukaisuudesta annetun lain
+ <ref href="/akn/fi/act/statute/2026/1271">(1271/2026)</ref>
+ nojalla; ja
+ </p>
+</content>
+</paragraph>
+<hcontainer eId="note_1" finlex:outline="huomautus" name="noteAuthorial">
+<content>
+<p>
+ L:lla
+ <ref href="/akn/fi/act/statute/2026/1281">1281/2026</ref>
+ muutettu 4 kohta tulee voimaan
+20.1.2027. Aiempi sanamuoto kuuluu:
+ </p>
+</content>
+</hcontainer>
 <paragraph eId="chp_2__sec_3__subsec_1__para_4">
 <num>4)</num>
 <content>
 <p>
- Lupa- ja valvontavirasto työsuojeluviranomaisena tekoälyasetuksen liitteen I jakson A kohdassa 8 mainitun säädöksen osalta sekä kohdissa 1 ja 9 mainittujen säädösten osalta, jos kyse on työsuojelun valvonnan alaan kuuluvista tuotteista työsuojelun valvonnasta ja työpaikan työsuojeluyhteistoiminnasta annetun lain
+ Lupa- ja valvontavirasto työsuojeluviranomaisena tekoälyasetuksen liitteen I jakson A kohdassa 8
+mainitun säädöksen osalta sekä kohdissa 1 ja 9 mainittujen säädösten osalta, jos kyse on työsuojelun
+valvonnan alaan kuuluvista tuotteista työsuojelun valvonnasta ja työpaikan
+työsuojeluyhteistoiminnasta annetun lain
  <ref href="/akn/fi/act/statute-consolidated/2006/44">(44/2006)</ref>
  sekä eräiden teknisten laitteiden vaatimustenmukaisuudesta annetun lain
  <ref href="/akn/fi/act/statute-consolidated/2004/1016">(1016/2004)</ref>
@@ -164,7 +207,8 @@
 <paragraph eId="chp_2__sec_3__subsec_1__para_5">
 <num>5)</num>
 <content>
-<p>Lääkealan turvallisuus- ja kehittämiskeskus tekoälyasetuksen liitteen I jakson A kohdissa 11 ja 12 mainittujen säädösten osalta.</p>
+<p>Lääkealan turvallisuus- ja kehittämiskeskus tekoälyasetuksen liitteen I jakson A kohdissa 11 ja
+12 mainittujen säädösten osalta.</p>
 </content>
 </paragraph>
 </subsection>
@@ -1115,6 +1159,19 @@
 <a href="https://www.eduskunta.fi/valtiopaivaasiakirjat/EV+162/2025">EV 162/2025</a>
 </p>
 <p>Euroopan parlamentin ja neuvoston asetus (EU) 2024/1689, EUVL L, 12.7.2024</p>
+</content>
+</hcontainer>
+</hcontainer>
+<hcontainer name="amendmentEntryIntoForceAndApplianceProvisions">
+<heading>Muutossäädösten voimaantulo ja soveltaminen</heading>
+<hcontainer eId="entryIntoForce_20261281" name="entryIntoForce">
+<heading>11.12.2026/1281:</heading>
+<content>
+<p>Tämä laki tulee voimaan 20 päivänä tammikuuta 2027.</p>
+<p>
+<ref href="/akn/fi/doc/government-proposal/2026/220">HE 220/2026</ref>, TyVM 10/2026, EV
+181/2026
+ </p>
 </content>
 </hcontainer>
 </hcontainer>

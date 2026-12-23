@@ -19,7 +19,7 @@
     "eu-muutosviitteet": {
       "url": "https://publications.europa.eu/webapi/rdf/sparql",
       "muoto": "cellar",
-      "sha256": "e7ede568624ba3b2b02031682cbd3d73e56b5bd1fae09bc55d37c135fac50843"
+      "sha256": "613c9e4c95814c6ceec0a3f8fe03f4c99a2e80fd2e2c6b12e1178caac3670c9d"
     },
     "eu-tekoalyasetus": {
       "url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0008.03/DOC_1",
@@ -29,17 +29,17 @@
     "finlex-valvontalaki": {
       "url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2025/1377/fin@latest",
       "muoto": "xml",
-      "sha256": "a2532759609a66d35f0e492262f02172139e4711f7ef3d6476bbe929db8a05c8"
+      "sha256": "2926b70834bffbef4ae1d0ad36da007d383338e6cddac3defc687f06c4956fa7"
     },
     "komissio": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
       "muoto": "html",
-      "sha256": "f6bc1ac81fcd36b8086bd154b9057eca5cbe73429d7f1ee1725ca339f15432ac"
+      "sha256": "c66980c174c697c68b1b53c3495402946a2ca5db7431e11f8949775d236efb71"
     },
     "tietosuoja": {
       "url": "https://tietosuoja.fi",
       "muoto": "html",
-      "sha256": "420e59358e6a49de5ca5cb8570b513c6d27b8594b276361bcece9a35547fefb9"
+      "sha256": "e58edda1a545b1eb0ffa1ec5b32c4310507a739ccd7a167fc663d16514b48338"
     },
     "traficom": {
       "url": "https://www.traficom.fi/fi/tekoalyn-saantely/tietoa-eun-tekoalyasetuksesta",
