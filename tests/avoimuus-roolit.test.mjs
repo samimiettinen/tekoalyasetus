@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { luokittele, valitseVelvoitteet } from '../mcp/lib/luokittelu.mjs';
 import { ehdota } from '../mcp/lib/haku.mjs';
+import { kasittele, TYOKALUT } from '../mcp/server.mjs';
 
 // Kaikki riskitiedot vahvistettu kielteisiksi; testit muuttavat yhtä tekijää kerrallaan.
 const kielteiset = {
@@ -42,6 +43,29 @@ test('valitseVelvoitteet: 50 art. 5 kohta vain, jos roolilla on oma avoimuusvelv
   const tarjoaja = valitseVelvoitteet({ rooli: 'tarjoaja', avoimuus, paiva: '2026-10-10' });
   assert.ok(!kayttoonottaja.some((v) => v.id === 'a_tapa'));
   assert.ok(tarjoaja.some((v) => v.id === 'a_tapa'));
+});
+
+const haeVelvoitteet = (syote) => kasittele({
+  jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'velvoitteet', arguments: { paivamaara: '2026-10-10', ...syote } }
+}).result;
+
+test('velvoitteet-työkalu vastaa jokaiseen skeeman sallimaan rooliin ja riskiluokkaan', () => {
+  const { rooli, riskiluokka } = TYOKALUT.find((t) => t.name === 'velvoitteet').inputSchema.properties;
+  for (const r of rooli.enum) {
+    for (const l of riskiluokka.enum) {
+      const tulos = haeVelvoitteet({ rooli: r, riskiluokka: l });
+      assert.equal(tulos.isError, false, `${r} / ${l}`);
+      assert.ok(Array.isArray(tulos.structuredContent.velvoitteet), `${r} / ${l}`);
+    }
+  }
+});
+
+test('velvoitteet-työkalu: avoimuusluokka antaa roolin omat 50 artiklan velvoitteet', () => {
+  const avoimuus = (rooli) => haeVelvoitteet({ rooli, riskiluokka: 'avoimuus' }).structuredContent.velvoitteet
+    .map((v) => v.id).filter((id) => id.startsWith('a_'));
+  assert.deepEqual(avoimuus('tarjoaja'), ['a_vuorovaikutus', 'a_merkinta', 'a_tapa']);
+  assert.deepEqual(avoimuus('kayttoonottaja'), ['a_tunteet', 'a_syvavaarennos', 'a_teksti', 'a_tapa']);
+  for (const rooli of ['maahantuoja', 'jakelija', 'valtuutettu_edustaja', 'gpai_tarjoaja']) assert.deepEqual(avoimuus(rooli), [], rooli);
 });
 
 test('avoimet kysymykset eivät toistu samanlaisina', () => {
