@@ -99,6 +99,20 @@ for (const versio of ['2025-11-25', '2026-07-28']) {
   });
 }
 
+test('valvontaviranomainen käyttää kutsukohtaista päivää samassa istunnossa', async () => {
+  const paivat = ['2027-01-20', '2027-01-19'];
+  const vastaukset = await istunto([
+    pyynto(0, 'initialize', { protocolVersion: '2025-11-25' }),
+    ...paivat.map((paivamaara, i) => pyynto(i + 1, 'tools/call', {
+      name: 'valvontaviranomainen', arguments: { liite_i_kohta: 9, paivamaara }
+    }))
+  ]);
+  const tulokset = vastaukset.slice(1).map((v) => v.result.structuredContent);
+  assert.deepEqual(tulokset.map((v) => v.paivamaara), paivat);
+  assert.match(tulokset[0].liite_i.peruste, /1271\/2026/);
+  assert.match(tulokset[1].liite_i.peruste, /1016\/2004/);
+});
+
 test('skeemavirheet ovat työkalun isError-vastauksia ja seuraava kutsu onnistuu', async () => {
   const huonot = [
     ['luokittele', { rooli: 'tuntematon' }], ['luokittele', { profilointi: 'kyllä' }],
@@ -106,6 +120,7 @@ test('skeemavirheet ovat työkalun isError-vastauksia ja seuraava kutsu onnistuu
     ['luokittele', { roolinvaihto: { ylimaarainen: true } }],
     ['aikataulu', { paivamaara: '2.8.2026' }], ['aikataulu', { paivamaara: '2026-02-29' }],
     ['aikataulu', { paivamaara: null }], ['aikataulu', { ylimaarainen: true }],
+    ['valvontaviranomainen', { paivamaara: '20.1.2027' }], ['valvontaviranomainen', { paivamaara: '2027-02-29' }],
     ['seuraamus', { rikkomus: 'ei_ole' }], ['seuraamus', { rikkomus: 'kielletty', liikevaihto_eur: -1 }],
     ['seuraamus', {}], ['hae_artikla', { artikla: 12 }], ['ehdota_kayttotapaus', null]
   ];

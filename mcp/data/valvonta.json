@@ -1,8 +1,17 @@
 {
  "_meta": {
-  "kuvaus": "Tekoälyasetuksen valvonnan järjestäminen Suomessa: laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025), voimaan 1.1.2026. Tarkistettu alkuperäisestä säädöstekstistä; tarkista mahdolliset myöhemmät muutokset Finlexistä.",
+  "kuvaus": "Suomen valvontalaki 1377/2025 tuli voimaan 1.1.2026. Sen 3 §:n 1 momentin 4 kohta muuttuu 20.1.2027. Valitse työsuojelua koskeva viittaus arviointipäivän mukaan.",
   "laki": "Laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025)",
   "finlex": "https://www.finlex.fi/fi/lainsaadanto/2025/1377"
+ },
+ "tyosuojelu": {
+  "muutoslaki": "1281/2026",
+  "virstanpylvas": "valvontalain_muutos",
+  "kohdat": [1, 8, 9],
+  "ehdolliset_kohdat": [1, 9],
+  "alkuperainen": "Työsuojelun valvonnan alaan kuuluminen arvioidaan lakien 44/2006 ja 1016/2004 nojalla.",
+  "muutettu": "Työsuojelun valvonnan alaan kuuluminen arvioidaan lain 1271/2026 nojalla.",
+  "koneet_ennen_muutosasetusta": {"viranomainen": "Tukes (kuluttajatuotteet) tai Lupa- ja valvontavirasto (työsuojelun valvonnan alaiset tuotteet)", "peruste": "1377/2025 3 § 1 mom. 1 ja 4 k."}
  },
  "tehtavat": [
   {"tehtava": "Keskitetty yhteyspiste ja viranomaisyhteistyön koordinointi", "viranomainen": "Liikenne- ja viestintävirasto (Traficom)", "peruste": "1377/2025 6 §; tekoälyasetus 70 art. 2 kohta"},
@@ -24,7 +33,7 @@
   {"saados": "10 (kaasulaitteet)", "viranomainen": "Turvallisuus- ja kemikaalivirasto (Tukes)", "peruste": "1377/2025 3 § 1 mom. 1 k."},
   {"saados": "11 (lääkinnälliset laitteet)", "viranomainen": "Lääkealan turvallisuus- ja kehittämiskeskus (Fimea)", "peruste": "1377/2025 3 § 1 mom. 5 k."},
   {"saados": "12 (in vitro -diagnostiikka)", "viranomainen": "Lääkealan turvallisuus- ja kehittämiskeskus (Fimea)", "peruste": "1377/2025 3 § 1 mom. 5 k."},
-  {"saados": "1 (koneet)", "viranomainen": "Ei enää liitteen I A-jaksossa", "peruste": "Asetus (EU) 2026/1744 siirsi koneasetuksen (EU) 2023/1230 liitteen I B-jaksoon. Lain 1377/2025 3 §:n 1 mom. viittaukset A-jakson 1 kohtaan (Tukes / Lupa- ja valvontavirasto) koskivat koneita; tarkista kansallisen lain mahdollinen päivitys."}
+  {"saados": "1 (koneet)", "viranomainen": "Ei enää liitteen I A-jaksossa", "peruste": "Asetus (EU) 2026/1744 poisti A-jakson 1 kohdan ja lisäsi koneasetuksen (EU) 2023/1230 B-jakson 21 kohtaan. Lain 1377/2025 3 §:n 1 momentin 1 ja 4 kohdassa on yhä viittaus A-jakson 1 kohtaan. Tarkista toimivalta alakohtaisesta sääntelystä."}
  ],
  "huomiot": [
   "Lupa- ja valvontavirasto toimii lain 3 §:ssä työsuojeluviranomaisena sekä liitteen III 5 a ja 5 d -kohtien valvojana.",

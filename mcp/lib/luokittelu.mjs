@@ -5,6 +5,7 @@ import { liiteIII, kiellot, velvoitteet, VASTUUVAPAUS } from './data.mjs';
 import { tarkistaPvm, VirheellinenSyote, virstanpylvas } from './aikataulu.mjs';
 import { puuttuvatTiedot } from './tietopohja.mjs';
 import { arviointiperusta } from './arviointiperusta.mjs';
+import { valvojaLiiteI, valvontalainRajaus } from './valvonta.mjs';
 
 export const ROOLIT = ['tarjoaja', 'kayttoonottaja', 'maahantuoja', 'jakelija', 'valtuutettu_edustaja'];
 export const POIKKEUKSET_6_3 = {
@@ -60,6 +61,7 @@ export function valvojatLiiteIII(id, { kriittinen_infra_ala, finanssivalvottava 
 export function luokittele(s = {}) {
   if (typeof s !== 'object' || s === null || Array.isArray(s)) throw new VirheellinenSyote('Syötteen on oltava objekti');
   const paiva = tarkistaPvm(s.paivamaara);
+  const valvonnanRajaus = valvontalainRajaus(paiva);
   const rooli = s.rooli ?? 'kayttoonottaja';
   if (!ROOLIT.includes(rooli)) throw new VirheellinenSyote(`rooli: sallitut arvot ${ROOLIT.join(', ')}`);
   const kielletyt = lista(s.kielletyt, kieltoIdt, 'kielletyt');
@@ -189,7 +191,7 @@ export function luokittele(s = {}) {
   if (avoimuus.length && !omaAvoimuus.length) {
     huomiot.push(`Järjestelmään liittyy avoimuusvelvoitteita, jotka kuuluvat toiselle roolille (${[...new Set(avoimuus.flatMap((a) => a.koskee))].join(', ')}): ${avoimuus.map((a) => a.artikla).join('; ')}. Annettujen tietojen perusteella organisaatiolla ei ole niistä omaa velvoitetta roolissa ${tehokasRooli}. Varmista toimittajalta, että velvoitteet täytetään, ja arvioi 50 art. 3 ja 4 kohta (tunteentunnistus, syväväärennökset, yleisölle julkaistava teksti) erikseen.`);
   }
-  if (avoimuus.length && suuririskinen) huomiot.push('Suuririskisen järjestelmän tarjoajan ja käyttöönottajan 50 artiklan velvoitteita valvoo Suomessa järjestelmän toimivaltainen markkinavalvontaviranomainen eikä Traficom (1377/2025 5 § 2 mom.).');
+  if (!valvonnanRajaus && avoimuus.length && suuririskinen) huomiot.push('Suomessa suuririskisen järjestelmän tarjoajan ja käyttöönottajan 50 artiklan velvoitteita valvoo järjestelmän toimivaltainen markkinavalvontaviranomainen (1377/2025 5 § 2 mom.).');
 
   // 5. Yleiskäyttöinen tekoälymalli (V luku)
   let gpai = null;
@@ -227,10 +229,19 @@ export function luokittele(s = {}) {
   const lisaaValvoja = (v, syy) => {
     if (!valvojat.some((x) => x.nimi === v.nimi && x.syy === syy)) valvojat.push({ nimi: v.nimi, peruste: v.peruste, ...(v.ehto ? { ehto: v.ehto } : {}), syy });
   };
-  if (kielletty) lisaaValvoja({ nimi: 'Tietosuojavaltuutetun toimisto', peruste: '1377/2025 4 §' }, 'kielletyt käytännöt');
-  liite3.forEach((id) => valvojatLiiteIII(id, s).forEach((v) => lisaaValvoja(v, `liite III ${id}`)));
-  if (liiteI?.suuririskinen) lisaaValvoja({ nimi: 'Liitteen I säädöksen mukainen markkinavalvontaviranomainen (ks. työkalu valvontaviranomainen)', peruste: '1377/2025 3 § 1 mom.' }, 'liite I');
-  if (omaAvoimuus.length && !suuririskinen) lisaaValvoja({ nimi: 'Liikenne- ja viestintävirasto (Traficom)', peruste: '1377/2025 5 §' }, 'avoimuusvelvoitteet');
+  if (valvonnanRajaus) {
+    huomiot.push(valvonnanRajaus);
+  } else {
+    if (kielletty) lisaaValvoja({ nimi: 'Tietosuojavaltuutetun toimisto', peruste: '1377/2025 4 §' }, 'kielletyt käytännöt');
+    liite3.forEach((id) => valvojatLiiteIII(id, s).forEach((v) => lisaaValvoja(v, `liite III ${id}`)));
+    if (liiteI?.suuririskinen) {
+      const valvoja = valvojaLiiteI(liiteI.kohta, paiva);
+      lisaaValvoja(valvoja
+        ? { nimi: valvoja.viranomainen, peruste: valvoja.peruste }
+        : { nimi: 'Liitteen I säädöksen mukainen markkinavalvontaviranomainen (ks. työkalu valvontaviranomainen)', peruste: '1377/2025 3 § 1 mom.' }, 'liite I');
+    }
+    if (omaAvoimuus.length && !suuririskinen) lisaaValvoja({ nimi: 'Liikenne- ja viestintävirasto (Traficom)', peruste: '1377/2025 5 §' }, 'avoimuusvelvoitteet');
+  }
   if (gpai) lisaaValvoja({ nimi: 'Euroopan komissio / tekoälytoimisto', peruste: '88–94 art. ja 101 art.' }, 'yleiskäyttöinen tekoälymalli');
 
   // 8. Riskiluokan yhteenveto. Puuttuvat kentät eivät ole kielteisiä vastauksia.

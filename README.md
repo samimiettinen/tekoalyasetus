@@ -35,7 +35,7 @@ EU:n tekoälyasetuksen (AI Act, asetus (EU) 2024/1689) käyttöönotto yrityksis
 | `velvoitteet` | Velvoitteet roolin ja riskiluokan mukaan. |
 | `aikataulu` | Soveltamisen virstanpylväät ja siirtymäsäännöt annettuna päivänä. |
 | `seuraamus` | Seuraamusmaksun enimmäismäärä (99 ja 101 art., laki 1377/2025 23 §), myös pk- ja pienet midcap-yritykset. |
-| `valvontaviranomainen` | Toimivaltainen viranomainen Suomessa (laki 1377/2025). |
+| `valvontaviranomainen` | Toimivaltainen viranomainen Suomessa ja toimivallan peruste. Valinnainen `paivamaara` (VVVV-KK-PP) valitsee valvontalain sanamuodon. Oletuksena on kuluva päivä (UTC). |
 | `hae_artikla` | Keskeisten artiklojen ja liitteiden virallinen suomenkielinen teksti sekä muutosasetuksen muutokset. |
 
 Lisäksi resurssit `tekoalyasetus://aikataulu`, `liite-iii`, `kiellot`, `velvoitteet`, `valvonta`, `seuraamukset` ja `lahteet`.
@@ -53,6 +53,8 @@ Arvioon sisältyvät `puuttuvat_tiedot`, `oletukset` ja `arviointiperusta`. Viim
 Työkalu käsittelee asetuksen piiriin kuuluvan tekoälyjärjestelmän riskejä. Soveltamisala tarkistetaan `riskiluokittelu`-skillissä mukana olevista 2 ja 3 artiklasta sekä niiden muutoksista. Kattavakaan syöte ei tarkoita oikeudellista hyväksyntää. Jos MCP ei ole käytettävissä, skillit voivat laatia lähteistetyn luonnoksen mukana olevista säädösteksteistä; silloin työkalun tuottamaa luokitusta tai tunnistetta ei väitetä saaduksi. Yhteinen työskentelyohje on [skills/kayttoohje.md](skills/kayttoohje.md).
 
 ## Asennus
+
+Asenna [Node.js:n uusin pitkäaikaistuettu versio (LTS)](https://nodejs.org/en/download) ja tarkista se komennolla `node --version`. Jos käytät nvm:ää, `nvm install` repon juuressa lukee tiedoston [`.nvmrc`](.nvmrc) ja ottaa uusimman LTS-version käyttöön. Plugarin tekninen vähimmäisvaatimus on Node 18. Käytä päivittäisessä työssä [tuettua versiota](https://nodejs.org/en/about/previous-releases).
 
 ### Claude Code
 
@@ -128,6 +130,7 @@ MCP tukee nykyversiota 2026-07-28 (`server/discover` ja pyyntökohtainen `_meta`
 | 27.7.2026 | Muutosasetus voimaan (mm. uusi 4 art. ja 4 a art.) |
 | 2.8.2026 | Avoimuusvelvoitteet (50 art.) ja yleiskäyttöisten mallien sakot (101 art.) |
 | 2.12.2026 | Uudet kiellot (5 art. 1 kohdan b a ja b b alakohta) ja vanhojen generatiivisten järjestelmien merkintävelvoite |
+| 20.1.2027 | Suomen valvontalain 3 §:n muutos (1281/2026). Työsuojelun valvonnan alaan kuuluvien tuotteiden rajaus perustuu lakiin 1271/2026. |
 | 2.8.2027 | Ennen 2.8.2025 markkinoille saatetut yleiskäyttöiset mallit |
 | 2.9.2027 | Komission markkinoille saattamisen jälkeisen seurannan ohjeet ja malli (72 art. 3 kohta) |
 | 2.12.2027 | Liitteen III suuririskiset järjestelmät |
@@ -135,13 +138,20 @@ MCP tukee nykyversiota 2026-07-28 (`server/discover` ja pyyntökohtainen `_meta`
 
 Mukana olevan säädösaineiston mukainen tila annettuna päivänä työkalulla `aikataulu`. Työkalun ajo ei tarkista verkosta uusia säädöksiä.
 
+### Valvontaviranomainen arviointipäivänä
+
+Käytä samaa arviointipäivää luokittelussa, viranomaishaussa ja aikataulussa. Esimerkiksi henkilönsuojainten (`liite_i_kohta: 9`) valvonta kuuluu kuluttajatuotteissa Tukesille ja työsuojelun valvonnan alaan kuuluvissa tuotteissa Lupa- ja valvontavirastolle. Jos tuotteen käyttötarkoitus on epäselvä, säilytä molemmat vaihtoehdot ehtoineen.
+
+[Alkuperäinen 3 §](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1377) viittaa lakeihin 44/2006 ja 1016/2004. [Muutoslaki 1281/2026](https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1281) vaihtaa viittauksen [lakiin 1271/2026](https://www.finlex.fi/fi/lainsaadanto/2026/1271) 20.1.2027 alkaen. Köysiratalaitteistojen (kohta 8) valvoja on edelleen Lupa- ja valvontavirasto. Muutos ei siirrä EU:n velvoitteiden soveltamispäiviä.
+
 ## Lähteet
 
 Kokoelma käyttää vain virallisia lähteitä: EUR-Lex (asetukset (EU) 2024/1689 ja (EU) 2026/1744 sekä tietosuoja-asetus (EU) 2016/679), Finlex (laki 1377/2025 sekä henkilöstöä, tietosuojaa ja hankintoja koskevat viittaukset: yhteistoimintalaki 1333/2021, laki 759/2004, julkisen sektorin yhteistoimintalait 449/2007 ja 1233/2013, tietosuojalaki 1050/2018, hankintalait 1397/2016 ja 1398/2016) sekä viranomaisten ohjeet (Traficom, tietosuojavaltuutettu, Euroopan komissio). Luettelo: `mcp/data/lahteet.json`. Konsolidoitua versiota ei ole laadittu. Alkuperäinen teksti ja muutokset esitetään erikseen, jotta muutokset ovat jäljitettävissä.
 
 ### Tunnetut rajoitukset
 
-- Finlexin tavallinen verkkosivu voi palauttaa pelkän sivurungon. Lähdeseuranta lukee siksi ajantasaisen lain virallisesta XML-rajapinnasta. Alkuperäisen lain 1377/2025 ja muutosasetuksen suhde (esim. uudet kiellot b a ja b b, koneasetuksen siirto liitteen I B-jaksoon, pienet midcap-yritykset) edellyttää sisällöllistä tarkistusta; onnistunut XML-haku ei yksin vahvista mukana olevia kansallisia sääntöjä ajantasaisiksi.
+- Lähdeseuranta lukee ajantasaisen lain Finlexin XML-rajapinnasta. Uusien kieltojen b a ja b b sekä pienten midcap-yritysten kansalliset seuraamusperusteet vaativat erillisen tarkistuksen.
+- Suomen valvontalain 3 §:ssä viitataan myös muutoksen 1281/2026 jälkeen liitteen I A-jakson 1 kohtaan. [Asetus (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/fin) poisti kyseisen kohdan ja lisäsi koneasetuksen B-jakson 21 kohtaan. Tarkista koneiden valvontaviranomainen alakohtaisesta sääntelystä. Luokittelu perustuu muutettuun EU-asetukseen myös silloin, kun arviointipäiväksi valitaan aiempi päivä.
 - Vanhojen suuririskisten järjestelmien 111 artiklan 2 kohdan siirtymästä annetaan huomautus. Velvoitelistan päivämäärät ovat luokan yleisiä päivämääriä: lopullinen soveltuminen edellyttää myös rakenteen muutosten ja viranomaiskäytön selvittämistä.
 - Komission ohjeet ja käytännesäännöt eivät ole sitovaa oikeutta, ja niitä julkaistaan jatkuvasti. Tarkista ajantasainen tilanne komission sivuilta.
 - Avainsanaehdotukset (`ehdota_kayttotapaus`) ovat apuväline. Puuttuva osuma ei tarkoita, ettei säännös koskisi järjestelmää.
@@ -171,7 +181,9 @@ npm run tarkista-lahteet # sisällön ja muutosviitteiden vertailu, ei kirjoituk
 node scripts/tarkista-lahteet.mjs --paivita --raportti=/polku/raporttiin # päivitä vain seurannan vertailuaineisto
 ```
 
-CI ajaa testit Node 18:lla, 20:lla ja 22:lla. Lähdeseuranta toimii omassa viikoittaisessa työnkulussaan. Lähdetarkistuksen paluukoodit: 0 = tarkistus onnistui (päivitystilassa vertailu kirjoitettu), 1 = tarkistus jäi puutteelliseksi, 2 = lukuajo löysi muutoksia. Testit toimivat ilman verkkoa.
+CI ajaa testit uusimmalla Node.js:n LTS-versiolla sekä yhteensopivuuden varmistamiseksi versioilla 18, 20, 22 ja 24. Testit toimivat ilman verkkoa. Viikoittainen lähdeseuranta hakee uusimman LTS-version jokaisella ajokerralla. [Dependabot](.github/dependabot.yml) tarkistaa GitHub Actionsin työkalut viikoittain ja ehdottaa päivityksiä pull requestissa.
+
+Lähdetarkistuksen paluukoodi 0 tarkoittaa onnistunutta tarkistusta ja päivitystilassa myös vertailuaineiston tallennusta. Koodi 1 kertoo puutteellisesta tarkistuksesta ja koodi 2 lukuajossa havaituista muutoksista.
 
 Muutosehdotukset ovat tervetulleita. Säädösviittauksen muutoksiin liitetään aina virallinen lähde.
 

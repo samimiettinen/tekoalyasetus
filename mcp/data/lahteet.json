@@ -6,9 +6,12 @@
  "saadokset": [
   {"nimi": "Asetus (EU) 2024/1689 (tekoälyasetus), suomenkielinen toisinto", "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:32024R1689", "huom": "Alkuperäinen teksti, EUVL L 12.7.2024."},
   {"nimi": "Asetus (EU) 2026/1744 (Digital Omnibus on AI), muutosasetus", "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=OJ:L_202601744", "huom": "EUVL L 24.7.2026, voimaan 27.7.2026."},
-  {"nimi": "Laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025)", "url": "https://www.finlex.fi/fi/lainsaadanto/2025/1377", "huom": "Voimaan 1.1.2026."}
+  {"nimi": "Laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025)", "url": "https://www.finlex.fi/fi/lainsaadanto/2025/1377", "huom": "Voimaan 1.1.2026."},
+  {"nimi": "Laki eräiden tekoälyjärjestelmien valvonnasta annetun lain 3 §:n muuttamisesta (1281/2026), voimaan 20.1.2027", "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1281", "huom": "Lupa- ja valvontaviraston toimivalta työsuojeluviranomaisena, 3 §:n 1 momentin 4 kohta.", "tarkistettu": "2026-12-23"}
  ],
  "liittyvat_saadokset": [
+  {"nimi": "Laki työssä käytettäväksi tarkoitettujen teknisten laitteiden vaatimustenmukaisuudesta (1271/2026)", "url": "https://www.finlex.fi/fi/lainsaadanto/2026/1271", "huom": "Valvontalain 3 §:n 1 momentin 4 kohdassa viitataan tähän lakiin 20.1.2027 alkaen."},
+  {"nimi": "Laki eräiden tekoälyjärjestelmien valvonnasta (1377/2025), alkuperäinen säädös", "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1377", "huom": "Alkuperäisen 3 §:n 1 momentin 4 kohdan viittaukset lakeihin 44/2006 ja 1016/2004."},
   {"nimi": "Asetus (EU) 2016/679 (yleinen tietosuoja-asetus)", "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:32016R0679", "huom": "Tietosuojan vaikutustenarviointi (35 ja 36 art.), automaattiset päätökset (22 art.); viitataan tekoälyasetuksen 26 art. 9 kohdassa ja 27 art. 4 kohdassa."},
   {"nimi": "Tietosuojalaki (1050/2018)", "url": "https://www.finlex.fi/fi/lainsaadanto/2018/1050", "huom": "Tietosuojavaltuutettu on tietosuoja-asetuksen tarkoittama kansallinen valvontaviranomainen (8 §)."},
   {"nimi": "Yhteistoimintalaki (1333/2021)", "url": "https://www.finlex.fi/fi/lainsaadanto/2021/1333", "huom": "Soveltamisala 2 §, vuoropuhelu 7 a ja 12 §, muutosneuvottelut uuden teknologian käyttöönotossa 16 §; tekoälyasetuksen 26 art. 7 kohdan tiedottamismenettelyjen kansallinen yhteys."},

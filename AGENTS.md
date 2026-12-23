@@ -24,4 +24,4 @@ node --test tests/*.test.mjs
 node scripts/tarkista-lahteet.mjs
 ```
 
-Generoidut plugin.json, mcp.json, .codex-plugin/plugin.json ja .agents/plugins/marketplace.json eivät ole käsin ylläpidettäviä. Clauden .mcp.json on MCP-määrityksen lähde; generaattori kääntää sen Codexin portable-muotoon. Molemmat osoittavat samaan mcp/server.mjs-tiedostoon. Aja hyväksymistarkistukset Node 18:lla ja 22:lla. PR-kuvaus sisältää muutokset, sisältö- ja alustadokumentaation lähteet, testitulokset, tarkistettavat asiat sekä korjaamatta jääneet ongelmat vakavuusjärjestyksessä.
+Generoidut plugin.json, mcp.json, .codex-plugin/plugin.json ja .agents/plugins/marketplace.json eivät ole käsin ylläpidettäviä. Clauden .mcp.json on MCP-määrityksen lähde. Generaattori kääntää sen Codexin portable-muotoon. Molemmat osoittavat samaan mcp/server.mjs-tiedostoon. Aja hyväksymistarkistukset uusimmalla Node.js:n LTS-versiolla sekä Node 18:lla ja 22:lla. PR-kuvaus sisältää muutokset, sisältö- ja alustadokumentaation lähteet, testitulokset, tarkistettavat asiat sekä korjaamatta jääneet ongelmat vakavuusjärjestyksessä.

@@ -35,6 +35,7 @@ test('README:n aikataulurivien merkitys ja päivä vastaavat tietoaineistoa', ()
     ['luvut_i_ii', 'Kielletyt käytännöt'], ['gpai_hallinto', 'Yleiskäyttöiset tekoälymallit'],
     ['kansallinen_laki', 'Suomen valvontalaki'], ['omnibus_voimaan', 'Muutosasetus voimaan'],
     ['yleinen_soveltaminen', 'Avoimuusvelvoitteet'], ['uudet_kiellot_ja_merkinta', 'Uudet kiellot'],
+    ['valvontalain_muutos', 'Suomen valvontalain 3 §:n muutos'],
     ['gpai_vanhat_mallit', 'Ennen 2.8.2025'], ['seurannan_malli', 'Komission markkinoille'],
     ['liite_iii', 'Liitteen III suuririskiset'], ['liite_i', 'Liitteen I suuririskiset']
   ]) {

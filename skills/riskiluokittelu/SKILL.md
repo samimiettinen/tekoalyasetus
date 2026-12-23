@@ -42,8 +42,8 @@ Tavoite: perusteltu, artikloihin sidottu luokittelu, jonka organisaation vastuuh
 
 - Riskiluokka, arvion tila ja perusteet artikloineen sekä soveltamisalan rajaus.
 - Arviointiperusta syötteineen, versioineen ja lähteineen; tosiseikkojen asiakirjalähteet kirjataan muistioon erikseen.
-- Velvoitteet päivämäärineen (työkalun `velvoitteet`-kenttä) ja niiden tila tänään.
-- Valvova viranomainen Suomessa (laki 1377/2025).
+- Velvoitteet päivämäärineen (työkalun `velvoitteet`-kenttä) ja niiden tila arviointipäivänä.
+- Valvova viranomainen Suomessa ja toimivallan peruste arviointipäivänä. Käytä lain 1377/2025 3 §:n 1 momentin 4 kohdasta 20.1.2027 alkaen lain 1281/2026 mukaista sanamuotoa. Jos henkilönsuojaimen käyttötarkoitus puuttuu, esitä molemmat valvojat ehtoineen ja kirjaa puuttuva tieto.
 - Avoimet kysymykset ja suositeltu seuraava toimenpide.
 - Hyväksyjän nimi, päivämäärä ja seuraava tarkistuspäivä.
 
