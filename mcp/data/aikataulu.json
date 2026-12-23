@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "kuvaus": "Tekoälyasetuksen (EU) 2024/1689 soveltamisaikataulu sellaisena kuin se on muutettuna asetuksella (EU) 2026/1744 sekä kansallisen valvontalain 1377/2025 voimaantulo.",
+  "kuvaus": "Tekoälyasetuksen (EU) 2024/1689 soveltamisaikataulu sellaisena kuin se on muutettuna asetuksella (EU) 2026/1744 sekä Suomen valvontalain 1377/2025 ja sen muutosten voimaantulo.",
   "tarkistettu": "2026-10-10"
  },
  "virstanpylvaat": [
@@ -59,6 +59,14 @@
    "kuvaus": "Uudet kiellot 5 art. 1 kohdan b a ja b b alakohta (ei-suostumuksellinen intiimi sisältö ja lasten seksuaalista hyväksikäyttöä esittävä aineisto) alkavat soveltua. Ennen 2.8.2026 markkinoille saatettujen synteettistä sisältöä tuottavien järjestelmien tarjoajien on noudatettava 50 art. 2 kohtaa viimeistään tänä päivänä.",
    "artiklat": ["113 art. 3 kohdan a alakohta (muutettu)", "111 art. 4 kohta (lisätty)"],
    "koskee": ["tarjoaja", "kayttoonottaja"]
+  },
+  {
+   "id": "valvontalain_muutos",
+   "pvm": "2027-01-20",
+   "otsikko": "Suomen valvontalain 3 §:n muutos",
+   "kuvaus": "Lupa- ja valvontaviraston toimivaltaa koskevassa säännöksessä viittaus lakeihin 44/2006 ja 1016/2004 vaihtuu viittaukseksi lakiin 1271/2026. Muutos koskee työsuojelun valvonnan alaan kuuluvien tuotteiden rajausta. Tekoälyasetuksen soveltamispäivät säilyvät ennallaan.",
+   "artiklat": ["1377/2025 3 § 1 mom. 4 k.", "1281/2026"],
+   "koskee": ["tarjoaja", "kayttoonottaja", "maahantuoja", "jakelija", "valtuutettu_edustaja", "viranomaiset"]
   },
   {
    "id": "gpai_vanhat_mallit",

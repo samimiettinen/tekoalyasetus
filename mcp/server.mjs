@@ -151,12 +151,13 @@ export const TYOKALUT = [
   {
     name: 'valvontaviranomainen',
     title: 'Valvova viranomainen Suomessa',
-    description: 'Kertoo lain 1377/2025 mukaisen toimivaltaisen viranomaisen liitteen III kohdalle, liitteen I säädökselle tai tehtävälle (kiellot, avoimuus, seuraamusmaksut, yhteyspiste). Ilman parametreja palauttaa koko toimivallanjaon.',
+    description: 'Kertoo lain 1377/2025 mukaisen toimivaltaisen viranomaisen liitteen III kohdalle, liitteen I säädökselle tai tehtävälle. Käytä samaa arviointipäivää kuin luokittelussa. Haku huomioi lain 1281/2026 voimaantulon. Ilman hakuehtoja saat koko toimivallanjaon.',
     inputSchema: {
       type: 'object',
       properties: {
         liite_iii: { type: 'string', enum: liiteIII.kohdat.map((k) => k.id) },
         liite_i_kohta: { type: 'integer', minimum: 1, maximum: 12 },
+        paivamaara: pvmSkeema,
         aihe: { type: 'string', description: 'Hakusana tehtävistä, esim. "avoimuus", "kielletty", "seuraamus".' },
         kriittinen_infra_ala: { type: 'string', enum: INFRA_ALAT },
         finanssivalvottava: { type: 'boolean' }

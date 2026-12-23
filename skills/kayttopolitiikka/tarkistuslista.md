@@ -36,6 +36,7 @@ Käy lista läpi päivityspolun vaiheessa 3. Rivit kuvaavat tyypillisiä väitte
 |---|---|---|
 | Seuraamukset esitetään vain suurimpina enimmäismäärinä | Pk-yrityksillä ja pienillä midcap-yrityksillä on omat sääntönsä, jotka vaihtelevat rikkomuslajeittain (99 art. 6 kohta). Laske organisaation kokoluokan ja liikevaihdon mukaan. | `seuraamus` |
 | Yksi viranomainen valvoo kaikkea | Toimivalta jakautuu tehtävittäin ja käyttötapauksittain. | `valvontaviranomainen` |
+| Henkilönsuojainten valvonta perustuu aina lakeihin 44/2006 ja 1016/2004 | Tarkista tuotteen käyttötarkoitus ja arviointipäivä. Valvontalain 3 §:n 1 momentin 4 kohta viittaa 20.1.2027 alkaen lakiin 1271/2026 (muutos 1281/2026). | `valvontaviranomainen`, `aikataulu` |
 | Uusien kieltojen seuraamusmaksuperuste oletetaan kansalliseen lakiin | Kansallisen lain alkuperäinen teksti ei välttämättä kata muutosasetuksella lisättyjä kieltoja. Tarkista lain muutokset. | `valvontaviranomainen` (huomiot) |
 
 ## Organisaation käytäntö

@@ -1,6 +1,7 @@
 // Säädöstekstin ja valvontatietojen haku.
 import { saadosteksti, valvonta, liiteIII } from './data.mjs';
-import { VirheellinenSyote } from './aikataulu.mjs';
+import { tarkistaPvm, VirheellinenSyote } from './aikataulu.mjs';
+import { kaikkiValvojatLiiteI, valvojaLiiteI, valvontalainRajaus } from './valvonta.mjs';
 import { valvojatLiiteIII } from './luokittelu.mjs';
 
 export function haeArtikla({ artikla } = {}) {
@@ -27,16 +28,18 @@ export function haeArtikla({ artikla } = {}) {
   };
 }
 
-export function haeValvonta({ liite_iii, liite_i_kohta, aihe, kriittinen_infra_ala, finanssivalvottava } = {}) {
-  const tulos = { laki: valvonta._meta.laki, finlex: valvonta._meta.finlex };
+export function haeValvonta({ liite_iii, liite_i_kohta, aihe, kriittinen_infra_ala, finanssivalvottava, paivamaara } = {}) {
+  const paiva = tarkistaPvm(paivamaara);
+  const rajaus = valvontalainRajaus(paiva);
+  const tulos = { paivamaara: paiva, laki: valvonta._meta.laki, finlex: valvonta._meta.finlex };
+  if (rajaus) return { ...tulos, tila: 'tulossa', huomiot: [rajaus] };
   if (liite_iii) {
     const k = liiteIII.kohdat.find((x) => x.id === String(liite_iii));
     if (!k) throw new VirheellinenSyote(`liite_iii: tuntematon kohta. Sallitut: ${liiteIII.kohdat.map((x) => x.id).join(', ')}`);
     tulos.liite_iii = { kohta: k.id, lyhyt: k.lyhyt, viranomaiset: valvojatLiiteIII(k.id, { kriittinen_infra_ala, finanssivalvottava }) };
   }
   if (liite_i_kohta !== undefined) {
-    const nro = Number(liite_i_kohta);
-    const r = valvonta.liite_i.find((x) => x.saados.startsWith(`${nro} `));
+    const r = valvojaLiiteI(Number(liite_i_kohta), paiva);
     if (!r) throw new VirheellinenSyote('liite_i_kohta: liitteen I A-jakson kohta 1–12');
     tulos.liite_i = r;
   }
@@ -46,9 +49,10 @@ export function haeValvonta({ liite_iii, liite_i_kohta, aihe, kriittinen_infra_a
   }
   if (!liite_iii && liite_i_kohta === undefined && !aihe) {
     tulos.tehtavat = valvonta.tehtavat;
-    tulos.liite_i = valvonta.liite_i;
+    tulos.liite_i = kaikkiValvojatLiiteI(paiva);
     tulos.liite_iii = liiteIII.kohdat.map((k) => ({ kohta: k.id, lyhyt: k.lyhyt, viranomaiset: k.valvova_viranomainen }));
   }
+  tulos.tila = 'sovelletaan';
   tulos.huomiot = valvonta.huomiot;
   return tulos;
 }

@@ -66,7 +66,7 @@ Koskeeko organisaatiota mallin tarjoajana? Perustelu:
 
 ## 7. Velvoitteet
 
-| Velvoite | Artikla | Sovelletaan alkaen | Tila tänään | Vastuuhenkilö | Todentava asiakirja |
+| Velvoite | Artikla | Sovelletaan alkaen | Tila arviointipäivänä | Vastuuhenkilö | Todentava asiakirja |
 |---|---|---|---|---|---|
 | | | | | | |
 
@@ -75,6 +75,8 @@ Koskeeko organisaatiota mallin tarjoajana? Perustelu:
 Vaaditaan / ei vaadita / ei tiedossa. Perustelu:
 
 ## 9. Valvova viranomainen Suomessa (laki 1377/2025)
+
+Kirjaa viranomainen ja toimivallan peruste arviointipäivänä. Jos toimivalta riippuu puuttuvasta tiedosta, kirjaa vaihtoehdot ehtoineen ja täydennä kohta 10.
 
 ## 10. Avoimet kysymykset ja seuraavat toimenpiteet
 
