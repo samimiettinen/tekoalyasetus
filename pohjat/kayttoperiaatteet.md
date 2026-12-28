@@ -61,3 +61,14 @@ Ilmoita virheellisestä, vahingollisesta tai epäilyttävästä tekoälyn toimin
 | Käyttötapauksen omistaja | Käyttötapauksen riskit ja velvoitteet | |
 | Tietosuojavastaava | Henkilötietojen käsittely, DPIA | |
 | Henkilöstöhallinto | Yhteistoimintamenettely, työntekijöiden tiedottaminen | |
+
+## 11. Agentit
+
+Organisaation suosituksia agenteille, jotka käyttävät työkaluja, lähettävät viestejä tai toimivat muuten itsenäisesti. Ne eivät ole tekoälyasetuksen vaatimuksia. Poista kohta, jos agentteja ei ole käytössä.
+
+- Jokaisella agentilla on nimetty vastuuhenkilö. Hän päättää agentin työkaluista ja käyttöoikeuksista ja voi keskeyttää sen toiminnan.
+- Ihminen hyväksyy etukäteen asennukset, käyttöoikeuksien laajennukset ja teot, joita ei voi perua. Lisäksi hyväksytään: [esim. maksut, sopimukset, viestit ulkopuolisille].
+- Agentti ei kierrä rajojaan teettämällä kiellettyä tekoa toisella agentilla. Tehtävän siirtäjä kertoo tiedossaan olevat rajat, ja vastaanottaja tarkistaa omat valtuutensa.
+- Pääsy tietoon ei yksin oikeuta julkaisemaan tai välittämään sitä. Agentti tarkistaa vastaanottajat ja käyttötarkoituksen.
+- Agentin käyttämät rekisterit, viestiarkistot ja kielimallipalvelut kuvataan erikseen: pääsy, säilytysaika ja poistaminen. Kuvaus: [linkki].
+- Inventaarioon kirjataan agentin kielimalli, alusta, työkalut, käyttöoikeudet ja itsenäiset toimenpiteet.
