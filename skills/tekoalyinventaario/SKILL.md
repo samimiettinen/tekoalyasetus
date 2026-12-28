@@ -14,6 +14,7 @@ Tavoite: kattava ja ylläpidettävä luettelo organisaation tekoälyjärjestelmi
 - **Laaja haavi, tarkka seula.** Kerää ensin kaikki ehdokkaat, myös ne, joista ei tiedetä, ovatko ne tekoälyä. Rajaa vasta sitten 3 artiklan 1 alakohdan määritelmän avulla.
 - **Käyttötapaus on luokittelun yksikkö, ei tuote.** Sama työkalu (esim. yleinen kielimalli) voi olla vähäriskinen tekstinluonnostelussa ja suuririskinen rekrytoinnissa. Kirjaa jokainen käyttötapaus omalle rivilleen.
 - **Piilossa oleva tekoäly.** Tarkista myös toimittajien ohjelmistot (HR-järjestelmä, CRM, kirjanpito, asiakaspalvelu, tietoturva) saatavilla olevista kuvauksista ja sopimuksista.
+- **Agentit omille riveilleen.** Kirjaa `huomiot`-sarakkeeseen kielimalli, alusta, työkalut, käyttöoikeudet, itsenäiset toimenpiteet ja pysyvä muisti säilytysaikoineen.
 - **Omistaja jokaiselle riville.** Kirjaa tiedossa oleva vastuuhenkilö. Jos omistajaa ei ole nimetty, merkitse se täydennettäväksi.
 
 ## Työnkulku

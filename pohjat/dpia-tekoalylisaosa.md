@@ -32,6 +32,7 @@ Täydentää käsittelyn järjestelmällistä kuvausta (35 art. 7 kohdan a alako
 | Tuotos | | | | |
 | Lokit ja keskusteluhistoria | | | | |
 | Muistitoiminnot ja käyttäjäprofiilit | | | | |
+| Agentin viestiarkisto tai muu pysyvä tallenne (erikseen kielimallipalvelun säilytyksestä) | | | | |
 | Mallin koulutus tai parantaminen toimittajalla | | | | |
 | Alikäsittelijät ja kolmansien osapuolten mallit | | | | |
 
